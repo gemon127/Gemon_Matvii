@@ -1,0 +1,77 @@
+body{
+    background: url(https://png.pngtree.com/png-vector/20220804/ourmid/pngtree-vintage-arcade-ambiance-a-retro-gaming-backdrop-featuring-red-bricks-and-classic-videogame-interface-elements-vector-png-image_28079742.jpg);
+     background-size: contain;
+    margin: 0;
+     padding: 0;
+      height: 100vh;
+
+
+}
+.mario{
+     height: 200px;
+     width: 200px;
+     position: absolute; 
+     bottom: 0px;
+      right: 1600px; 
+      display: flex; 
+      gap: 15px;
+            animation: go 4s ease ;
+}
+
+@keyframes go{
+    0%{
+      bottom: 200px;
+    }
+    5%{
+              bottom: 300px;
+                right: 1020px;
+    }
+    10%{
+                      bottom: 0px;
+                right: 820px;
+    }
+    50%{
+        bottom: 0px;
+        right: 700px;
+    }
+    90%{
+        bottom: 250px;       
+    }
+
+    100%{
+        right: 0px;
+        bottom: 0px;
+
+    }
+}
+header{
+   
+    animation: headerA 25s ease;
+   background-color: yellow;
+    color: black;
+      justify-content: center;
+      font-size: 100px;
+}
+header > ul{
+     display: flex;
+     justify-content: space-between;
+     width: 100%;
+     height: 300px;
+}
+@keyframes headerA{
+    0%{
+        opacity: 0;
+    }
+    100%{
+        opacity: 100;
+    }
+}
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,58 @@
+body{
+    background: url(https://st.depositphotos.com/24484402/53522/v/1600/depositphotos_535222908-stock-illustration-vector-flat-card-with-super.jpg);
+     background-size: cover;
+    margin: 0;
+     padding: 0;
+      height: 100vh;
+}
+.mario{
+     height: 300px;
+     width: 300px;
+     position: absolute; 
+     bottom: 140px;
+      right: 1300px; 
+      display: flex; 
+      gap: 15px;
+            animation: go 4s ease ;
+
+}
+
+header{
+   
+    animation: headerA 16s ease;
+   background-color: yellow;
+    color: black;
+      justify-content: center;
+      font-size: 100px;
+}
+header > ul{
+     display: flex;
+     justify-content: space-between;
+     width: 100%;
+     height: 300px;
+}
+@keyframes headerA{
+    0%{
+        opacity: 0;
+    }
+    100%{
+        opacity: 100;
+    }
+}
+
+@keyframes go{
+    0%{
+        right: 700px;
+    }
+    50%{
+        bottom: 600px;
+    }
+
+    100%{
+        right: 200px;
+
+    }
+}
+
+
+

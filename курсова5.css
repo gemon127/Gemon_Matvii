@@ -1,0 +1,66 @@
+body{
+    background: url(3.png);
+         background-size: cover;
+    margin: 0;
+     padding: 0;
+      height: 100vh;
+}
+
+.mario{
+     height: 200px;
+     width: 200px;
+     position: absolute; 
+     bottom: 0px;
+      right: 1600px; 
+      display: flex; 
+      gap: 15px;
+            animation: go 4s ease ;
+}
+header{
+   
+    animation: headerA 25s ease;
+   background-color: yellow;
+    color: black;
+      justify-content: center;
+      font-size: 100px;
+}
+header > ul{
+     display: flex;
+     justify-content: space-between;
+     width: 100%;
+     height: 300px;
+}
+@keyframes headerA{
+    0%{
+        opacity: 0;
+    }
+    100%{
+        opacity: 100;
+    }
+}
+@keyframes go{
+    0%{
+      bottom: 200px;
+    }
+    5%{
+              bottom: 700px;
+                right: 120px;
+    }
+    10%{
+                      bottom: 0px;
+                right: 100px;
+    }
+    50%{
+        bottom: 0px;
+        right: 70px;
+    }
+    90%{
+        bottom: 300px;       
+    }
+
+    100%{
+        right: 0px;
+        bottom: 0px;
+
+    }
+}
